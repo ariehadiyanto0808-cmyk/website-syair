@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator Shio & Angka</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- Background -->
+    <div class="bg-overlay"></div>
+    
+    <!-- Konten Utama -->
+    <div class="container">
+        <div class="card">
+            <!-- Header -->
+            <div class="header">
+                <h1>
+                    <i class="fas fa-dragon"></i> 
+                    Generator Shio & Angka
+                </h1>
+                <p class="subtitle">Ramalan Shio dan Angka Jitu Hari Ini</p>
+            </div>
+            
+            <!-- Tanggal -->
+            <div class="date-display" id="dateDisplay">
+                <i class="fas fa-calendar-alt"></i>
+                <span id="currentDate">Memuat tanggal...</span>
+            </div>
+            
+            <!-- SHIO -->
+            <div class="shio-section">
+                <div class="shio-label">
+                    <i class="fas fa-star"></i> SHIO
+                </div>
+                <div class="shio-container">
+                    <div class="shio-image-wrapper">
+                        <img id="shioImage" src="" alt="Shio">
+                    </div>
+                    <div class="shio-info">
+                        <div class="shio-name" id="shioName">-</div>
+                        <div class="shio-number" id="shioNumber">-</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- BBFS -->
+            <div class="number-section">
+                <div class="section-label">
+                    <i class="fas fa-hashtag"></i> BBFS
+                </div>
+                <div class="number-display bbfs-display" id="bbfsDisplay">
+                    0 0 0 0 0 0 0
+                </div>
+            </div>
+            
+            <!-- COLOK BEBAS -->
+            <div class="number-section">
+                <div class="section-label">
+                    <i class="fas fa-circle"></i> COLOK BEBAS
+                </div>
+                <div class="number-display colok-display" id="colokDisplay">
+                    - / -
+                </div>
+            </div>
+            
+            <!-- ANGKA MAIN -->
+            <div class="number-section">
+                <div class="section-label">
+                    <i class="fas fa-arrow-right"></i> ANGKA MAIN
+                </div>
+                <div class="number-display main-display" id="mainDisplay">
+                    - - - - -
+                </div>
+            </div>
+            
+            <!-- ANGKA 4D -->
+            <div class="number-section">
+                <div class="section-label">
+                    <i class="fas fa-trophy"></i> ANGKA 4D
+                </div>
+                <div class="number-display angka4d-display" id="angka4dDisplay">
+                    <span>----</span>
+                    <span>----</span>
+                    <span>----</span>
+                    <span>----</span>
+                </div>
+            </div>
+            
+            <!-- SYAIR -->
+            <div class="syair-section">
+                <div class="section-label">
+                    <i class="fas fa-feather-alt"></i> SYAIR
+                </div>
+                <div class="syair-content" id="syairContent">
+                    <p>Klik tombol Generate untuk mendapatkan syair</p>
+                </div>
+            </div>
+            
+            <!-- Tombol Generate -->
+            <button id="generateBtn">
+                <i class="fas fa-wand-magic-sparkles"></i> 
+                Generate Hari Ini
+            </button>
+            
+            <!-- Tombol Download -->
+            <button id="downloadBtn" class="download-btn">
+                <i class="fas fa-download"></i> 
+                Download Gambar
+            </button>
+        </div>
+    </div>
+    
+    <!-- HTML2Canvas untuk download -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
